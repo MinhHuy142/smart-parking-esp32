@@ -1,0 +1,139 @@
+|--- number__distance_cm <= 17.20
+|   |--- number__variation <= 0.73
+|   |   |--- number__variation <= 0.12
+|   |   |   |--- slot__slot_P1 <= 0.50
+|   |   |   |   |--- number__distance_cm <= 3.15
+|   |   |   |   |   |--- class: PARKED
+|   |   |   |   |--- number__distance_cm >  3.15
+|   |   |   |   |   |--- number__distance_cm <= 3.95
+|   |   |   |   |   |   |--- class: PARKED
+|   |   |   |   |   |--- number__distance_cm >  3.95
+|   |   |   |   |   |   |--- class: PARKED
+|   |   |   |--- slot__slot_P1 >  0.50
+|   |   |   |   |--- number__distance_cm <= 2.85
+|   |   |   |   |   |--- number__distance_cm <= 2.05
+|   |   |   |   |   |   |--- class: ENTERING
+|   |   |   |   |   |--- number__distance_cm >  2.05
+|   |   |   |   |   |   |--- class: ENTERING
+|   |   |   |   |--- number__distance_cm >  2.85
+|   |   |   |   |   |--- number__distance_cm <= 4.15
+|   |   |   |   |   |   |--- class: PARKED
+|   |   |   |   |   |--- number__distance_cm >  4.15
+|   |   |   |   |   |   |--- class: PARKED
+|   |   |--- number__variation >  0.12
+|   |   |   |--- number__variation <= 0.52
+|   |   |   |   |--- number__variation <= 0.27
+|   |   |   |   |   |--- number__distance_cm <= 2.85
+|   |   |   |   |   |   |--- class: ENTERING
+|   |   |   |   |   |--- number__distance_cm >  2.85
+|   |   |   |   |   |   |--- class: PARKED
+|   |   |   |   |--- number__variation >  0.27
+|   |   |   |   |   |--- number__distance_cm <= 2.50
+|   |   |   |   |   |   |--- class: ENTERING
+|   |   |   |   |   |--- number__distance_cm >  2.50
+|   |   |   |   |   |   |--- class: ENTERING
+|   |   |   |--- number__variation >  0.52
+|   |   |   |   |--- number__distance_cm <= 7.55
+|   |   |   |   |   |--- number__variation <= 0.64
+|   |   |   |   |   |   |--- class: PARKED
+|   |   |   |   |   |--- number__variation >  0.64
+|   |   |   |   |   |   |--- class: PARKED
+|   |   |   |   |--- number__distance_cm >  7.55
+|   |   |   |   |   |--- class: ENTERING
+|   |--- number__variation >  0.73
+|   |   |--- number__variation <= 0.78
+|   |   |   |--- slot__slot_P1 <= 0.50
+|   |   |   |   |--- class: ENTERING
+|   |   |   |--- slot__slot_P1 >  0.50
+|   |   |   |   |--- number__delta <= 0.15
+|   |   |   |   |   |--- number__distance_cm <= 2.50
+|   |   |   |   |   |   |--- class: PARKED
+|   |   |   |   |   |--- number__distance_cm >  2.50
+|   |   |   |   |   |   |--- class: PARKED
+|   |   |   |   |--- number__delta >  0.15
+|   |   |   |   |   |--- class: ENTERING
+|   |   |--- number__variation >  0.78
+|   |   |   |--- number__distance_cm <= 16.75
+|   |   |   |   |--- number__variation <= 1.24
+|   |   |   |   |   |--- number__distance_cm <= 4.75
+|   |   |   |   |   |   |--- class: ENTERING
+|   |   |   |   |   |--- number__distance_cm >  4.75
+|   |   |   |   |   |   |--- class: ENTERING
+|   |   |   |   |--- number__variation >  1.24
+|   |   |   |   |   |--- class: ENTERING
+|   |   |   |--- number__distance_cm >  16.75
+|   |   |   |   |--- number__delta <= -0.65
+|   |   |   |   |   |--- class: ENTERING
+|   |   |   |   |--- number__delta >  -0.65
+|   |   |   |   |   |--- number__distance_cm <= 16.90
+|   |   |   |   |   |   |--- class: ENTERING
+|   |   |   |   |   |--- number__distance_cm >  16.90
+|   |   |   |   |   |   |--- class: ENTERING
+|--- number__distance_cm >  17.20
+|   |--- number__variation <= 0.65
+|   |   |--- number__distance_cm <= 82.75
+|   |   |   |--- number__distance_cm <= 51.45
+|   |   |   |   |--- number__distance_cm <= 48.35
+|   |   |   |   |   |--- number__distance_cm <= 44.10
+|   |   |   |   |   |   |--- class: ENTERING
+|   |   |   |   |   |--- number__distance_cm >  44.10
+|   |   |   |   |   |   |--- class: EMPTY
+|   |   |   |   |--- number__distance_cm >  48.35
+|   |   |   |   |   |--- number__distance_cm <= 51.10
+|   |   |   |   |   |   |--- class: PASSING
+|   |   |   |   |   |--- number__distance_cm >  51.10
+|   |   |   |   |   |   |--- class: PASSING
+|   |   |   |--- number__distance_cm >  51.45
+|   |   |   |   |--- number__distance_cm <= 82.15
+|   |   |   |   |   |--- number__distance_cm <= 54.15
+|   |   |   |   |   |   |--- class: EMPTY
+|   |   |   |   |   |--- number__distance_cm >  54.15
+|   |   |   |   |   |   |--- class: EMPTY
+|   |   |   |   |--- number__distance_cm >  82.15
+|   |   |   |   |   |--- slot__slot_P3 <= 0.50
+|   |   |   |   |   |   |--- class: EMPTY
+|   |   |   |   |   |--- slot__slot_P3 >  0.50
+|   |   |   |   |   |   |--- class: PASSING
+|   |   |--- number__distance_cm >  82.75
+|   |   |   |--- class: PASSING
+|   |--- number__variation >  0.65
+|   |   |--- number__variation <= 11.31
+|   |   |   |--- number__distance_cm <= 45.90
+|   |   |   |   |--- slot__slot_P1 <= 0.50
+|   |   |   |   |   |--- number__delta <= -9.80
+|   |   |   |   |   |   |--- class: ENTERING
+|   |   |   |   |   |--- number__delta >  -9.80
+|   |   |   |   |   |   |--- class: PASSING
+|   |   |   |   |--- slot__slot_P1 >  0.50
+|   |   |   |   |   |--- number__variation <= 3.34
+|   |   |   |   |   |   |--- class: PASSING
+|   |   |   |   |   |--- number__variation >  3.34
+|   |   |   |   |   |   |--- class: ENTERING
+|   |   |   |--- number__distance_cm >  45.90
+|   |   |   |   |--- number__variation <= 1.65
+|   |   |   |   |   |--- number__distance_cm <= 51.10
+|   |   |   |   |   |   |--- class: PASSING
+|   |   |   |   |   |--- number__distance_cm >  51.10
+|   |   |   |   |   |   |--- class: PASSING
+|   |   |   |   |--- number__variation >  1.65
+|   |   |   |   |   |--- number__variation <= 7.91
+|   |   |   |   |   |   |--- class: EMPTY
+|   |   |   |   |   |--- number__variation >  7.91
+|   |   |   |   |   |   |--- class: PASSING
+|   |   |--- number__variation >  11.31
+|   |   |   |--- number__variation <= 12.90
+|   |   |   |   |--- number__variation <= 12.73
+|   |   |   |   |   |--- number__variation <= 12.30
+|   |   |   |   |   |   |--- class: PASSING
+|   |   |   |   |   |--- number__variation >  12.30
+|   |   |   |   |   |   |--- class: PASSING
+|   |   |   |   |--- number__variation >  12.73
+|   |   |   |   |   |--- class: ENTERING
+|   |   |   |--- number__variation >  12.90
+|   |   |   |   |--- number__distance_cm <= 73.40
+|   |   |   |   |   |--- slot__slot_P2 <= 0.50
+|   |   |   |   |   |   |--- class: PASSING
+|   |   |   |   |   |--- slot__slot_P2 >  0.50
+|   |   |   |   |   |   |--- class: PASSING
+|   |   |   |   |--- number__distance_cm >  73.40
+|   |   |   |   |   |--- class: PASSING
