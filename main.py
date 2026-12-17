@@ -1,7 +1,7 @@
 # MicroPython ESP32 / Thonny - 3 HC-SR04, 3 LED, KHONG CO COI.
 # Wi-Fi va token duoc giu nguyen tu ban ban gui dang chay duoc.
 WIFI_SSID = 
-WIFI_PASSWORD = "bar456789"
+WIFI_PASSWORD = 
 TB_TOKEN =
 
 # P1: TRIG D25, ECHO D26, LED D5.
